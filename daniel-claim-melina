@@ -1,0 +1,111 @@
+Is was falsch mit dem code habs 3 mal probirtt schon immer das gleiche error 
+
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #000;
+            color: #e0e0e0;
+            font-family: 'Playfair Display', serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(3.5rem, 10vw, 6rem);
+            color: #ff1493; /* hot pink für den Namen */
+            letter-spacing: 0.15em;
+            margin-bottom: 1.5rem;
+            text-shadow: 0 0 20px rgba(255, 20, 147, 0.4);
+        }
+        .date {
+            font-size: clamp(1.3rem, 4vw, 1.8rem);
+            color: #8B0000; /* crimson */
+            opacity: 0.8;
+            margin-bottom: 3rem;
+            letter-spacing: 0.1em;
+        }
+        .container {
+            max-width: 800px;
+            opacity: 0;
+            animation: fadeIn 2s forwards 0.5s;
+        }
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+        p {
+            font-size: clamp(1.3rem, 4.5vw, 1.9rem);
+            margin: 1.8rem 0;
+            color: #d0d0d0;
+        }
+        .tease, .bratty {
+            color: #ff1493; /* pink Akzent für teasing */
+            font-style: italic;
+        }
+        .challenge {
+            font-size: clamp(2rem, 6vw, 3rem);
+            color: #8B0000; /* blood red */
+            margin-top: 4rem;
+            letter-spacing: 0.2em;
+            text-shadow: 0 0 15px rgba(139, 0, 0, 0.6);
+        }
+        .extra {
+            font-size: clamp(1.1rem, 3.5vw, 1.5rem);
+            opacity: 0.85;
+            margin-top: 4rem;
+            border-top: 1px solid #c11c84;
+            padding-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Daniel</h1>
+        <p class="date">18. Februar 2026</p>
+
+        <p>Diese Seite ist nur für dich gemacht, stinker.</p>
+        <p>Nur du sollst das hier sehen (und der kleine da unten).</p>
+
+        <p>Aber wenn diese endlose Distanz so weitergeht…</p>
+        <p>sind wir vielleicht nicht für immer zusammen.</p>
+        <p>Vielleicht gehör ich dir gar nicht richtig.</p>
+        <p>Vielleicht kannst du mich nie ganz haben.</p>
+
+        <p class="tease">Ich bin nicht dein.</p>
+        <p class="tease">Du kannst mich nicht besitzen.</p>
+        <p class="tease">(…noch nicht. Oder doch? Komm her und versuch’s.)</p>
+
+        <p>Jeder Kilometer zwischen uns fühlt sich wie eine Kette... die ich selbst angelegt habe.</p>
+        <p>Aber ich vermisse deine Hände, die sie zerreißen könnten.</p>
+
+        <p class="bratty">Du denkst Melina gehöre dir..? Süß.</p>
+        <p class="bratty">Ich lass dich glauben, was du willst... solange du kommst und es mir beweist.</p>
+        <p class="bratty">Sonst bleib ich frei. Und du bleibst hungrig.</p>
+
+        <p>Stell dir vor, wie ich warte... in der Dunkelheit, die du mir gegeben hast.</p>
+        <p>Komm her, bevor ich vergesse, warum ich überhaupt dein sein wollte.</p>
+
+        <p class="challenge">Beweis es mir. Jetzt.</p>
+        <p class="challenge">Oder ich werd wirklich nicht mehr dein sein.</p>
+
+        <p class="extra">Trau dich. hab dich lieb (ig) dumb ahh</p>
+    </div>
+</body>
+</html>
